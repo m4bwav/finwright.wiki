@@ -6,6 +6,7 @@ Setup
 - [Install Python](Install-Python)
 - [Install Git](Install-Git)
 - [Troubleshooting](Troubleshooting)
+- [Command list](Command-List)
 
 Elsewhere
 

@@ -8,5 +8,6 @@ The recommendations come from published research and your own records. They are 
 - [Install Python](Install-Python): Python 3.10 or later, the one thing finwright needs.
 - [Install Git](Install-Git): Windows only, for the `sh` the guard hook starts with.
 - [Troubleshooting](Troubleshooting): errors and their fixes.
+- [Command list](Command-List): every command of `fw.py` 0.18.2 with its options, from the tool's own help.
 
 The [README](https://github.com/m4bwav/finwright#readme) has the full feature list and [safeguards](https://github.com/m4bwav/finwright/blob/master/skills/finwright/references/safeguards.md).
